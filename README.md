@@ -7,7 +7,7 @@ https://github.com/hibabenalaya09-glitch/rapport (branche `main`, dépôt public
 Archive du projet déposée dans le dépôt : `report__.zip`
 
 ## Mot-clé découvert pendant l'investigation
-`reflection` — piste retenue à partir de la ligne 10 du journal d'archive (*« Compare the subject with what the camera sees twice. »*), en lien avec l'enquête autour de **Guest 3 — Adrian Cole**, son indice de déviation biologique ($B = 46$), le **Sector D** et les indices des lignes 9 à 11 du journal d'archive.
+`reflection`
 
 ## Principales étapes réalisées
 - **Prise en main des fichiers du dossier :** j'ai commencé par récupérer les documents de l'enquête (*Research Facility 17*), lire les consignes et parcourir les profils, les photos, le rapport médical, le journal d'accès et le journal d'archive récupéré pour comprendre ce qui s'était passé.
