@@ -3,8 +3,7 @@
 **Hiba Ben Alaya (1 LIG 1)**
 
 ## Lien vers le dépôt GitHub
-https://github.com/hibabenalaya09-glitch/rapport (branche `main`, dépôt public)
-Archive du projet déposée dans le dépôt : `report__.zip`
+https://github.com/hibabenalaya09-glitch/rapport 
 
 ## Mot-clé découvert pendant l'investigation
 `reflection`
